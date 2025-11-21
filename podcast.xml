@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+    xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+
+<channel>
+    <title>Podcast Criminale</title>
+    <link>https://alvaroduechiappe.github.io/podcast-criminale/</link>
+    <description>Podcast dedicato ai più famosi serial killer, cold case e crimini reali. Nuova puntata ogni venerdì alle 12:00.</description>
+    <language>it</language>
+
+    <itunes:author>Podcast Criminale</itunes:author>
+    <itunes:explicit>yes</itunes:explicit>
+    <itunes:image href="https://alvaroduechiappe.github.io/podcast-criminale/images/Cover.jpeg" />
+
+    <!-- Gli episodi verranno aggiunti automaticamente da n8n -->
+</channel>
+</rss>
